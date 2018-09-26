@@ -29,11 +29,14 @@ Wrote code to test the limits of the servos.
 9/26/18
 Tested some of the servos on the hexapod with these results:  
 
-| Servo         | Status        |
+| Servo 1        | Status        |
 | ------------- | ------------- |
 | 1 - A         | Working       |
 | 1 - B         | Working       |
-| 1 - C         | Working       |
+| 1 - C         | Working       | 
+
+| Servo 2        | Status        |
+| ------------- | ------------- |
 | 2 - A         | Working       |
 | 2 - B         | Working       |
 | 2 - C         | Not Working   |
