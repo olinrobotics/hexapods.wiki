@@ -43,4 +43,4 @@ Tested some of the servos on the hexapod with these results:
 
 
 
-Last edited by inkering(dieter) 9/26/18
+Last edited by dieter brehm 9/26/18
