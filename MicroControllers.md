@@ -4,7 +4,7 @@
 
 Putting all servos on the Arduino vs. through the SSC-32: http://marc-tetrapod.blogspot.com/2012/10/arduino-ssc-32-servo.html
 
-Updated version of our SSC-32: https://www.robotshop.com/en/lynxmotion-ssc-32u-usb-servo-controller.html
+Buy updated version of our SSC-32: https://www.robotshop.com/en/lynxmotion-ssc-32u-usb-servo-controller.html
 
 User manual for SSC-32 (our current one): http://www.lynxmotion.com/images/html/build136.htm
 User manual for SSC-32U: http://www.lynxmotion.com/images/data/lynxmotion_ssc-32u_usb_user_guide.pdf
