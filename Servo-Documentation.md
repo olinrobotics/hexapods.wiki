@@ -22,10 +22,21 @@ The bottom-most servos. For control:
 * 90: Perpendicular downwards.
 * 130: Upper limit. Tucked under robot. 
 
-
 ## History
 9/19/18
 Wrote code to test the limits of the servos.
+
+9/26/18
+Tested some of the servos on the hexapod with these results:
+| Servo         | Status        |
+| ------------- | ------------- |
+| 1 - A         | Working       |
+| 1 - B         | Working       |
+| 1 - C         | Working       |
+| 2 - A         | Working       |
+| 2 - B         | Working       |
+| 2 - C         | Not Working   |
+
 
 
 Last edited by hkolano 9/19/18
