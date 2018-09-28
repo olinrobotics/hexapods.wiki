@@ -26,7 +26,11 @@ The bottom-most servos. For control:
 9/19/18
 Wrote code to test the limits of the servos.
 
+9/26/18
+Began testing the servos
+
 9/28/18
+Labeled the servos
 Finished testing the servos on the hexapod with these results:  
 
 
