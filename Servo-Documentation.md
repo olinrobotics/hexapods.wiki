@@ -1,6 +1,6 @@
 # Servos!
 
-The servos are HS-645MG's from HiTec. The hexapod has 18; each node is labelled 1-6, and from center they are designated a, b, and c respectively. 
+The servos are [HS-645MG's](https://www.robotshop.com/media/files/pdf/hs645mg.pdf) from HiTec. The hexapod has 18; each node is labelled 1-6, and from center they are designated a, b, and c respectively. 
 
 ### A Servos
 The top servos. For control:
