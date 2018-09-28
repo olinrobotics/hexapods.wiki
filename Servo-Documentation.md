@@ -31,6 +31,7 @@ Began testing the servos
 
 9/28/18
 Labeled the servos
+
 Finished testing the servos on the hexapod with these results:  
 
 
