@@ -26,8 +26,15 @@ The bottom-most servos. For control:
 9/19/18
 Wrote code to test the limits of the servos.
 
-9/26/18
-Tested some of the servos on the hexapod with these results:  
+9/28/18
+Finished testing the servos on the hexapod with these results:  
+
+
+| Servo 1        | Status        |
+| ------------- | ------------- |
+| 1 - A         | Working       |
+| 1 - B         | Working       |
+| 1 - C         | Working       | 
 
 | Servo 2        | Status        |
 | ------------- | ------------- |
@@ -39,7 +46,7 @@ Tested some of the servos on the hexapod with these results:
 | ------------- | ------------- |
 | 3 - A         | Working       |
 | 3 - B         | Working       |
-| 3 - C         | Not Working   |
+| 3 - C         | Working       |
 
 | Servo 4        | Status        |
 | ------------- | ------------- |
