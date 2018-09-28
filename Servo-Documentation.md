@@ -29,18 +29,36 @@ Wrote code to test the limits of the servos.
 9/26/18
 Tested some of the servos on the hexapod with these results:  
 
-| Servo 1        | Status        |
-| ------------- | ------------- |
-| 1 - A         | Working       |
-| 1 - B         | Working       |
-| 1 - C         | Working       | 
-
 | Servo 2        | Status        |
 | ------------- | ------------- |
 | 2 - A         | Working       |
 | 2 - B         | Working       |
-| 2 - C         | Not Working   |
+| 2 - C         | Working       | 
+
+| Servo 3        | Status        |
+| ------------- | ------------- |
+| 3 - A         | Working       |
+| 3 - B         | Working       |
+| 3 - C         | Not Working   |
+
+| Servo 4        | Status        |
+| ------------- | ------------- |
+| 4 - A         | Working       |
+| 4 - B         | Working       |
+| 4 - C         | Working       | 
 
 
+| Servo 5        | Status        |
+| ------------- | ------------- |
+| 5 - A         | Working       |
+| 5 - B         | Working       |
+| 5 - C         | Working       | 
 
-Last edited by dieter brehm 9/26/18
+
+| Servo 6        | Status        |
+| ------------- | ------------- |
+| 6 - A         | Working       |
+| 6 - B         | Working       |
+| 6 - C         | Working       | 
+
+Last edited by david tarazi 9/28/18
