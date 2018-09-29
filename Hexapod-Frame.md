@@ -1,0 +1,1 @@
+The components of the original Hexapod frame were obtained from [Lynxmotion](https://www.robotshop.com/en/lynxmotion-hexapods-1.html). 3D models of the components can be downloaded from their [website](http://www.lynxmotion.com/s-5-ses-3d-models.aspx).
