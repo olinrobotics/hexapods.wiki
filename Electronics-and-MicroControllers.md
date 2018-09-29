@@ -20,6 +20,8 @@ Purchase page: https://www.dfrobot.com/product-752.html
 
 Wiki: https://www.dfrobot.com/wiki/index.php/Power_Module_(SKU:DFR0205)
 
+A different one that may be useful? https://www.dfrobot.com/product-1552.html
+
 ## Relay Module
 
 Purchase page: https://www.dfrobot.com/product-64.html
