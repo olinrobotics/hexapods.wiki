@@ -13,3 +13,8 @@ User manual for SSC-32U: http://www.lynxmotion.com/images/data/lynxmotion_ssc-32
 # DC-DC Power Module
 
 Purchase page: https://www.dfrobot.com/product-752.html
+Wiki: https://www.dfrobot.com/wiki/index.php/Power_Module_(SKU:DFR0205)
+
+# Other electronics/sensors
+
+## Relay Module
