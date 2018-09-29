@@ -9,3 +9,7 @@ It also looks like we bought most of the mechanical components: https://www.robo
 
 User manual for SSC-32 (our current one): http://www.lynxmotion.com/images/html/build136.htm
 User manual for SSC-32U: http://www.lynxmotion.com/images/data/lynxmotion_ssc-32u_usb_user_guide.pdf
+
+# DC-DC Convertor
+
+Purchase page: https://www.dfrobot.com/product-752.html
