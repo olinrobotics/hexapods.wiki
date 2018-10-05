@@ -38,11 +38,10 @@ to do this, one possible option is to stack the IO expansion board and the
 arduino and then use wires to connect up the servo shield separately in order to
 get access to everything.
 
-### Usage
+## Usage
 
 #### Software
 Adafruit provides this library for accessing the shield(s) via I2C: <https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library>
-
 
 # Other electronics/sensors
 
