@@ -27,3 +27,7 @@ A different one that may be useful? https://www.dfrobot.com/product-1552.html
 Purchase page: https://www.dfrobot.com/product-64.html
 
 Wiki: https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)
+
+## Servo Shield
+
+Purchase page: https://www.adafruit.com/product/1411
