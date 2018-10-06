@@ -40,9 +40,14 @@ get access to everything.
 
 ## Usage
 
-#### Software
+### Software
 Adafruit provides this library for accessing the shield(s) with arduino via I2C:
 <https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library>  
+
+
+# Arduino Mega
+
+Purchase page https://store.arduino.cc/usa/arduino-mega-2560-rev3  
 
 # Other electronics/sensors
 
