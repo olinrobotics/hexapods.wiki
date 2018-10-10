@@ -44,6 +44,10 @@ get access to everything.
 Adafruit provides this library for accessing the shield(s) with arduino via I2C:
 <https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library>  
 
+# Arduino Sensor Shield
+
+product page: http://www.yourduino.com/sunshop/index.php?l=product_detail&p=195  
+(we may have purchased this somewhere else but this link has some documentation)
 
 # Arduino Mega
 
