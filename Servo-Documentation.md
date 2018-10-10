@@ -8,6 +8,9 @@ The top servos. For control:
 * 90: Straight out from center. 
 * 180: Upper limit.
 
+* pulse limit min for servo shield: 125
+* pulse limit max for servo shield: 900
+
 ### B Servos
 The middle servos. For control:
 * 40: Low limit, if the C servo is tucked in to about 110.
