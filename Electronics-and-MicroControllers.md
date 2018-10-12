@@ -1,17 +1,3 @@
-# SSC-32
-
-## Helpful links
-
-Putting all servos on the Arduino vs. through the SSC-32: http://marc-tetrapod.blogspot.com/2012/10/arduino-ssc-32-servo.html
-
-Buy updated version of our SSC-32: https://www.robotshop.com/en/lynxmotion-ssc-32u-usb-servo-controller.html
-
-It also looks like we bought most of the mechanical components: https://www.robotshop.com/en/lynxmotion.html
-
-User manual for SSC-32 (our current one): http://www.lynxmotion.com/images/html/build136.htm
-
-User manual for SSC-32U: http://www.lynxmotion.com/images/data/lynxmotion_ssc-32u_usb_user_guide.pdf
-
 # Adafruit Servo Shield
 
 Purchase page: https://www.adafruit.com/product/1411  
@@ -19,14 +5,14 @@ Adafruit guide: https://learn.adafruit.com/adafruit-16-channel-pwm-slash-servo-s
 
 ## Setup
 
-### soldering
+### Soldering
 ![Board Picture](https://cdn-shop.adafruit.com/970x728/1411-05.jpg "Board Picture")  
 We probably want to solder header pins onto the 16 servo connection pins with PWM, V+, and GND pins for each servo.  
 
 We also are going to want to solder a power connector onto the board's V+ and GND pins on the left of the board(see picture).  
 
 
-### wiring  
+### Wiring  
 In order to use the board with an arduino, you need to connect it to the following pins:  
 * 3v and 5v arduino power pins for pwm and i2c chips
 * SDL/SDA I2C pins on the arduino
