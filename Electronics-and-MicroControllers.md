@@ -59,4 +59,5 @@ Wiki: https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(
 
 Purchase page: http://www.castlecreations.com/en/cc-bec-pro-010-0004-01
 
-# Wiring Components 
+# Next Steps (maybe waaay)
+Try converting to a teensy
