@@ -60,6 +60,3 @@ https://media.digikey.com/pdf/Data%20Sheets/DFRobot%20PDFs/DFR0017_Web.pdf
 ## Regulator
 
 Purchase page: http://www.castlecreations.com/en/cc-bec-pro-010-0004-01
-
-# Next Steps (maybe waaay)
-Try converting to a teensy
