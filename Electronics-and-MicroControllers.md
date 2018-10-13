@@ -55,6 +55,8 @@ Purchase page: https://www.dfrobot.com/product-64.html
 
 Wiki: https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)
 
+https://media.digikey.com/pdf/Data%20Sheets/DFRobot%20PDFs/DFR0017_Web.pdf
+
 ## Regulator
 
 Purchase page: http://www.castlecreations.com/en/cc-bec-pro-010-0004-01
