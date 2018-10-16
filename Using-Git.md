@@ -1,5 +1,7 @@
 A brief note on how to work with github. Assume your branch name is "mybranch". 
 
+Another helpful tutorial exists https://github.com/olinrobotics/olinrobotics.github.io/wiki/Tutorial:-Basics-of-Github. 
+
 ## First, some basics. 
 
 #### Local vs Origin
