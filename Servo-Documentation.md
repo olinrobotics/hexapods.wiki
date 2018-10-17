@@ -27,7 +27,9 @@ The bottom-most servos. For control:
 
 ### PWM Values
 The servos require a PWM value of 140 at the minimum angle of 0 degrees, and 520 at the maximum angle of 180 degrees.
-PWM = 1.05556*theta + 140
+* PWM = 1.05556*theta + 140
+* Servos B & C on legs 4-6 are reversed, requiring a PWM value of 520 at the minimum angle of 0 degrees, and 140 at the maximum angle of 180 degrees.
+* Servo B is centered at 90 degrees, rather than 80 degrees, such that vertical is 180 degrees and horizontal is 90 degrees.
 
 ## History
 9/19/18
