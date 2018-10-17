@@ -60,3 +60,7 @@ Sample code and wiring: https://media.digikey.com/pdf/Data%20Sheets/DFRobot%20PD
 ## Regulator
 
 Purchase page: http://www.castlecreations.com/en/cc-bec-pro-010-0004-01
+
+## Tilt Sensor
+
+Sample code and wiring: https://www.dfrobot.com/wiki/index.php/DFRobot_Tilt_Sensor_(SKU:DFR0028)
