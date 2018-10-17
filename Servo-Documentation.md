@@ -25,6 +25,10 @@ The bottom-most servos. For control:
 * 90: Perpendicular downwards.
 * 130: Upper limit. Tucked under robot. 
 
+### PWM Values
+The servos require a PWM value of 140 at the minimum angle of 0 degrees, and 520 at the maximum angle of 180 degrees.
+PWM = 1.05556*theta + 140
+
 ## History
 9/19/18
 Wrote code to test the limits of the servos.
