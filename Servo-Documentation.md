@@ -31,6 +31,7 @@ The servos require a PWM value of 140 at the minimum angle of 0 degrees, and 520
 * Servos B & C on legs 4-6 are reversed, requiring a PWM value of 520 at the minimum angle of 0 degrees, and 140 at the maximum angle of 180 degrees.
 * Some servos are slightly offset; the following offsets represent actual angle - desired angle, centered on 90 degrees (such that servo B is horizontal at 90 degrees):
 |         | Leg 1 | Leg 2 | Leg 3 | Leg 4 | Leg 5 | Leg 6 |
+|---------|-------|-------|-------|-------|-------|-------|
 | Servo A |   0   |  10   |  10   |   5   |  11   |   5   |
 | Servo B |  -3   |  20   |   5   |   3   |  12   |   2   |
 | Servo C |  -1   |  15   |   8   |   2   |   0   |   4   |
