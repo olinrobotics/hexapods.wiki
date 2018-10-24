@@ -64,3 +64,13 @@ Purchase page: http://www.castlecreations.com/en/cc-bec-pro-010-0004-01
 ## Tilt Sensor
 
 Sample code and wiring: https://www.dfrobot.com/wiki/index.php/DFRobot_Tilt_Sensor_(SKU:DFR0028)
+
+## Force Sensitive Resistor
+
+Purchase page: https://www.adafruit.com/product/166  
+Adafruit guide resource: https://learn.adafruit.com/force-sensitive-resistor-fsr
+
+## Triple Axis Accelerometer:
+
+Purchase page: https://www.adafruit.com/product/2809  
+Adafruit guide file: https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout?view=all
