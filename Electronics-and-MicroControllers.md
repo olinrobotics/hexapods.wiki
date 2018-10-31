@@ -34,6 +34,7 @@ Adafruit provides this library for accessing the shield(s) with arduino via I2C:
 
 product page: http://www.yourduino.com/sunshop/index.php?l=product_detail&p=195  
 (we may have purchased this somewhere else but this link has some documentation)
+![ArdMegaShield Picture](http://www.yourduino.com/sunshop/images/products/large_195_MEGA-SensorShieldV20-1024.jpg "ArdMegaShield Picture")  
 
 # Arduino Mega
 
