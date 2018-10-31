@@ -1,3 +1,5 @@
+# Power Diagram
+
 ![PowerDiaPic](https://github.com/olinrobotics/hexapods/blob/master/wiki_pictures/PowerDiagramHexapod.png "PowerDiaPic")
 
 # Adafruit Servo Shield
