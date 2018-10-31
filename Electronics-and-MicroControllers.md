@@ -39,10 +39,15 @@ product page: http://www.yourduino.com/sunshop/index.php?l=product_detail&p=195
 # Arduino Mega
 
 Purchase page https://store.arduino.cc/usa/arduino-mega-2560-rev3  
+![ArdMega Picture](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg "ArdMega Picture")
 
 # Other electronics/sensors
 
-## DC-DC Power Module
+## DC-DC Power Modules
+
+### DFRobot 
+
+![DFR powerMod pic](https://image.dfrobot.com/image/cache/data/DFR0205/0193-450x300.jpg "DFR powerMod pic")
 
 Purchase page: https://www.dfrobot.com/product-752.html
 
