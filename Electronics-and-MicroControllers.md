@@ -2,7 +2,7 @@
 
 ![PowerDiaPic](https://github.com/olinrobotics/hexapods/blob/master/wiki_pictures/PowerDiagramHexapod.png "PowerDiaPic")
 
-The hexapod uses two LiPo batteries; one 8 cell battery to power the servos and one 3 cell battery for logic. Since there are 18 servos, we suspect the battery will have to be changed reasonably often. To bump these down to voltages that our shields can handle, we have DC-DC converters. The Arduino Mega operates in a higher voltage range, so it's supplied with 7.5V; the servo motors, on the other hand, run off 4.8-6V, so that circuit runs on a 5V output. 
+The hexapod uses two LiPo batteries; one 8 cell battery to power the servos and one 3 cell battery for logic. Since there are 18 servos, we suspect the battery will have to be changed reasonably often. To bump these down to voltages that our shields can handle, we have DC-DC converters. The Arduino Mega operates in a higher voltage range, so it's supplied with 7.5V; the servo motors, on the other hand, run off 4.8-6V, so that circuit runs on a 5V output. The motor line has a relay controlled by the Arduino Mega so the servo motors won't get power until the "brain" is on. It also includes an E-Stop that will shut off only the motors, in case something goes wrong. 
 
 # Adafruit Servo Shield
 
