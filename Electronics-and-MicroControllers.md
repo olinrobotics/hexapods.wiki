@@ -1,4 +1,4 @@
-
+![](C:\Users\hkolano\Stuff\Clubs\Hexapods\PowerDiagramHexapod.png)
 
 # Adafruit Servo Shield
 
