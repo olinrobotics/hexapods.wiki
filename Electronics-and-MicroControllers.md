@@ -1,4 +1,4 @@
-![](C:\Users\hkolano\Stuff\Clubs\Hexapods\PowerDiagramHexapod.png)
+![PowerDiaPic](https://github.com/olinrobotics/hexapods/blob/master/wiki_pictures/PowerDiagramHexapod.png "PowerDiaPic")
 
 # Adafruit Servo Shield
 
