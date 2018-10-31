@@ -55,6 +55,11 @@ Wiki: https://www.dfrobot.com/wiki/index.php/Power_Module_(SKU:DFR0205)
 
 A different one that may be useful? https://www.dfrobot.com/product-1552.html
 
+### CastleCreations
+
+Purchase page: http://www.castlecreations.com/en/cc-bec-pro-010-0004-01
+![CC powerMod pic](http://www.castlecreations.com/img/product/010-0004-01_1-Z.jpg "CC powerMod pic")
+
 ## Relay Module
 
 Purchase page: https://www.dfrobot.com/product-64.html
@@ -62,10 +67,6 @@ Purchase page: https://www.dfrobot.com/product-64.html
 Wiki: https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)
 
 Sample code and wiring: https://media.digikey.com/pdf/Data%20Sheets/DFRobot%20PDFs/DFR0017_Web.pdf
-
-## Regulator
-
-Purchase page: http://www.castlecreations.com/en/cc-bec-pro-010-0004-01
 
 ## Tilt Sensor
 
