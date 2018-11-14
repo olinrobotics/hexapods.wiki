@@ -90,4 +90,6 @@ Adafruit guide file: https://learn.adafruit.com/adafruit-lis3dh-triple-axis-acce
 
 # LiDAR:  
 
-Possible info source: http://roboticsweekends.blogspot.com/2017/12/how-to-connect-neato-xv-11-lidar-to.html
+Possible info sources:   
+* http://roboticsweekends.blogspot.com/2017/12/how-to-connect-neato-xv-11-lidar-to.html  
+* http://bombilee.blogspot.com/2010/12/arduino-mega-xv-11-lds-motor-dirver.html  
