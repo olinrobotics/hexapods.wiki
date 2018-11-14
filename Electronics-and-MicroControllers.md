@@ -87,3 +87,7 @@ Adafruit guide resource: https://learn.adafruit.com/force-sensitive-resistor-fsr
 
 Purchase page: https://www.adafruit.com/product/2809  
 Adafruit guide file: https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout?view=all
+
+# LiDAR:  
+
+Possible info source: http://roboticsweekends.blogspot.com/2017/12/how-to-connect-neato-xv-11-lidar-to.html
