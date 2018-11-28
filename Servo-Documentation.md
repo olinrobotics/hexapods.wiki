@@ -33,9 +33,9 @@ The servos require a PWM value of 140 at the minimum angle of 0 degrees, and 520
 
 |         | Leg 1 | Leg 2 | Leg 3 | Leg 4 | Leg 5 | Leg 6 |
 |---------|-------|-------|-------|-------|-------|-------|
-| Servo A |   0   |  10   |  10   |   5   |  11   |   5   |
-| Servo B |  -3   |  20   |   5   |   3   |  12   |   2   |
-| Servo C |  -1   |  15   |   8   |   2   |   0   |   4   |
+| Servo A |   0   |  10   |  10   |  -5   |   0   |  -2   |
+| Servo B |  -3   |  20   |   5   |  10   |   0   |   8   |
+| Servo C |  -1   |  13   |   8   |   9   |  10   |   6   |
 
 ## History
 9/19/18
