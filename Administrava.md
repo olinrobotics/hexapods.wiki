@@ -16,4 +16,11 @@ In addition to general support from Dave Barrett and the RoboLab, the team recei
 
 # Into the Future 
 
+Potential further endeavors:
+* Putting bump sensors on all six legs for climbing and rough terrain
+* Coding in the Lidar for area mapping and path planning, RPi integration
+* Something something Zip Line
+* An enclosure for the electronics, for aesthetics and /not shorting out anything/ purposes
+* Ability to fold into a smaller space
+
 # Other links 
