@@ -24,3 +24,9 @@ Potential further endeavors:
 * Ability to fold into a smaller space
 
 # Other links 
+
+Besides GitHub, we also have a Slack and an Asana. 
+
+The RoboLab Asana might be here: https://app.asana.com/0/177226078182878/overview
+
+The RoboLab Slack is at olinrobo.slack.com. 
