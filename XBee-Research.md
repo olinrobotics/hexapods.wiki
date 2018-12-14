@@ -1,4 +1,4 @@
-## XBee wireless control research
+## XBee Wireless Control Research
 
 **Setup Instructions**
 1. Download and install [XCTU](https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu)
@@ -34,6 +34,6 @@
 * Preamble ID (HP): 0
 * Network ID (ID): 7FFF
 
-### Things that we have in the robolab (That we could find)  
+### RoboLab XBee Inventory (that we could find)  
 * https://www.sparkfun.com/products/retired/11634 - x2  
 * https://www.sparkfun.com/products/11812 - x1  
