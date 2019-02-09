@@ -49,7 +49,8 @@ Servo motors have no potentiometer feedback that we can use. Below are instructi
 6) Attach the servos original 3 wires to your microcontroller normally(ground, power, signal), then connect the new potentiometer wire to an analog pin. Then you can include the pin in your code and analogRead() the values.
 7) Analog read potentiometer pin to find range limits of the servo. These will fluctuate slightly so choose the minimum and maximum values that you will use to be slightly inside the extreme range.
 8) Make an equation to convert analog read numbers to degrees. This is necessary because the current code controls servo movement by inputting degrees.
-Ex: min and max values of analogRead were ~149 & ~977. I chose 175 and 950. Then made conversion equation:
+
+Ex: My min and max values I found using analogRead were ~149 & ~977. I chose to use 175 and 950 as my range. Then I made the analogRead() value to degree conversion equation:
 degree = (analog - 175) / 4.3
 
 ## History
