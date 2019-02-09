@@ -37,7 +37,7 @@ The servos require a PWM value of 140 at the minimum angle of 0 degrees, and 520
 | Servo B |  -3   |  20   |   5   |  10   |   0   |   8   |
 | Servo C |  -1   |  13   |   8   |   9   |  10   |   6   |
 
-###How to Hack the Servo Potentiometer
+### How to Hack the Servo Potentiometer
 
 Servo motors have no potentiometer feedback that we can use. Below are instructions on how to access the potentiometer to gain real-time feedback on the servo motors orientation. 
 
