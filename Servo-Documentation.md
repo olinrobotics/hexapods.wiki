@@ -53,6 +53,8 @@ Servo motors have no potentiometer feedback that we can use. Below are instructi
 Ex: My min and max values I found using analogRead were ~149 & ~977. I chose to use 175 and 950 as my range. Then I made the analogRead() value to degree conversion equation:
 degree = (analog - 175) / 4.3
 
+For more information and visual aids go to : https://www.instructables.com/id/Servo-Feedback-Hack-free/
+
 ## History
 9/19/18
 Wrote code to test the limits of the servos.
