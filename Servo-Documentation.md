@@ -37,6 +37,21 @@ The servos require a PWM value of 140 at the minimum angle of 0 degrees, and 520
 | Servo B |  -3   |  20   |   5   |  10   |   0   |   8   |
 | Servo C |  -1   |  13   |   8   |   9   |  10   |   6   |
 
+###How to Hack the Servo Potentiometer
+
+Servo motors have no potentiometer feedback that we can use. Below are instructions on how to access the potentiometer to gain real-time feedback on the servo motors orientation. 
+
+1) Take out the 4 screws on the bottom of the servo and then remove the bottom piece. This will let you access the PCB. Do not lose the screws.
+2) Find the solder blob that connects to the potentiometer. You can do this using a multimeter and measuring each blob against ground. The potentiometer blob value will change when you twist the servo horn/arm.
+3) Solder a wire to the solder nub you found, preferably one that isn't the same color as any of the servos original 3 wires.
+4) Drill a hole in the bottom cap of the servo. You need to access the potentiometer through the wire you just attached, so be careful and triple check your measurements before drilling. Putting small scratch marks on the inside of the cap may help.
+5) Fit the wire through hole in the cap and rescrew the cap to the motor. Make sure the cap is orientated correctly.
+6) Attach the servos original 3 wires to your microcontroller normally(ground, power, signal), then connect the new potentiometer wire to an analog pin. Then you can include the pin in your code and analogRead() the values.
+7) Analog read potentiometer pin to find range limits of the servo. These will fluctuate slightly so choose the minimum and maximum values that you will use to be slightly inside the extreme range.
+8) Make an equation to convert analog read numbers to degrees. This is necessary because the current code controls servo movement by inputting degrees.
+Ex: min and max values of analogRead were ~149 & ~977. I chose 175 and 950. Then made conversion equation:
+degree = (analog - 175) / 4.3
+
 ## History
 9/19/18
 Wrote code to test the limits of the servos.
@@ -88,20 +103,5 @@ Finished testing the servos on the hexapod with these results:
 | 6 - B         | Working       |
 | 6 - C         | Working       | 
 
-
-##How to Hack the Servo Potentiometer
-
-Servo motors have no potentiometer feedback that we can use. Below are instructions on how to access the potentiometer to gain real-time feedback on the servo motors orientation. 
-
-1) Take out the 4 screws on the bottom of the servo and then remove the bottom piece. This will let you access the PCB. Do not lose the screws.
-2) Find the solder blob that connects to the potentiometer. You can do this using a multimeter and measuring each blob against ground. The potentiometer blob value will change when you twist the servo horn/arm.
-3) Solder a wire to the solder nub you found, preferably one that isn't the same color as any of the servos original 3 wires.
-4) Drill a hole in the bottom cap of the servo. You need to access the potentiometer through the wire you just attached, so be careful and triple check your measurements before drilling. Putting small scratch marks on the inside of the cap may help.
-5) Fit the wire through hole in the cap and rescrew the cap to the motor. Make sure the cap is orientated correctly.
-6) Attach the servos original 3 wires to your microcontroller normally(ground, power, signal), then connect the new potentiometer wire to an analog pin. Then you can include the pin in your code and analogRead() the values.
-7) Analog read potentiometer pin to find range limits of the servo. These will fluctuate slightly so choose the minimum and maximum values that you will use to be slightly inside the extreme range.
-8) Make an equation to convert analog read numbers to degrees. This is necessary because the current code controls servo movement by inputting degrees.
-Ex: min and max values of analogRead were ~149 & ~977. I chose 175 and 950. Then made conversion equation:
-degree = (analog - 175) / 4.3
 
 Last edited by david tarazi 9/28/18
