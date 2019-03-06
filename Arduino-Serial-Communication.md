@@ -46,9 +46,13 @@ The examples shown above use helper functions ```s2i``` and ```s2d``` to convert
 
 Finally, the parser only looks as far into ```params``` as you specify in your function call. As such, extra parameters will be ignored by the parser, and it will not throw an exception.
 
-### Update the RasPi code
 
-The Raspberry Pi side is not fully implemented, so it's not yet clear what steps, if any, need to be taken here.
+## Serial listener and ROS
+
+Serial commands are sent to the Arduino from a Raspberry Pi running rospy and connected via USB. There is a ```PiSerial``` object that, when instantiated, begins to listen to the ```serial``` rostopic and push information to the Arduino.
+
+You can send serial commands by either calling the ```send_raw(string)``` or ```send(command, *params)``` methods of the PiSerial object, or by publishing a string to ```serial``` that meets the specifications described in the previous section.
+
 
 ## Potential errors
 
@@ -59,3 +63,5 @@ Based on the way serial communication was implemented, there are a few failure c
 - The Arduino serial parser has a maximum packet length, number of parameters, and command length. If these values are exceeded, it may or may not cause a runtime error.
 
 - Nothing happens on the Arduino side until a semicolon character is received. This means that errors in the Pi side, or lapses/errors in UART, could result in the total omission of a packet.
+
+- The port of the USB device needs to be specified manually in the PiSerial object. This is likely going to be ```/dev/ttyUSB0``` or ```/dev/ttyACM0```, but it could be different based on the configuration of the Pi. Referring to an unused port should raise an exception in the python code. Trying to access the wrong USB device may not.
