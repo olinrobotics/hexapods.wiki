@@ -19,7 +19,7 @@ This new board will use an Atmega 2560, just like the Arduino Mega, and combine 
 
 | Part               | Digikey Part Number  | Cost Each (USD) | Quantity | Cost (USD) |
 | ------------------ |:-------------------- | --------------: | -------: | ---------: |
-| Atmega 2560 QFP | [ATMEGA2560-16AURCT-ND](https://www.digikey.com/product-detail/en/microchip-technology/ATMEGA2560-16AUR/ATMEGA2560-16AURCT-ND/3789436) | 12.35 | 1 | 12.35 |
+| Atmega 2560 QFP | [ATMEGA2561-16AU-ND](https://www.digikey.com/product-detail/en/microchip-technology/ATMEGA2561-16AU/ATMEGA2561-16AU-ND/735457) | 12.07 | 1 | 12.07 |
 | Micro USB 2.0 Connector | [609-4616-1-ND](https://www.digikey.com/product-detail/en/amphenol-icc-fci/10118193-0001LF/609-4616-1-ND/2785380) | 0.45 | 1 | 0.45 |
 | USB to UART Bridge | [768-1007-1-ND](https://www.digikey.com/product-detail/en/ftdi-future-technology-devices-international-ltd/FT232RL-REEL/768-1007-1-ND/1836402) | 4.50 | 1 | 4.50 |
 | Power Multiplexer | [296-46373-1-ND](https://www.digikey.com/product-detail/en/texas-instruments/TPS2113ADRBR/296-46373-1-ND/7033547) | 2.01 | 1 | 2.01 |
@@ -29,7 +29,7 @@ This new board will use an Atmega 2560, just like the Arduino Mega, and combine 
 | 5V Buzzer | [433-1028-ND](https://www.digikey.com/product-detail/en/soberton-inc/WT-1205/433-1028-ND/479674) | 0.54 | 1 | 0.54 |
 | 3-row, 12-pin RA header | [SAM13035-ND](https://www.digikey.com/product-detail/en/samtec-inc/TSW-104-08-T-T-RA/SAM13035-ND/6691863) | 0.82 | 6 | 4.92 |
 | 16MHz Crystal Oscillator | [535-10226-1-ND](https://www.digikey.com/product-detail/en/abracon-llc/ABLS-16.000MHZ-B4-T/535-10226-1-ND/2184261) | 0.27 | 1 | 0.27 |
-| | | | | 35.68 |
+| | | | | 35.40 |
 
 
 
