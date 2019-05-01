@@ -37,3 +37,4 @@
 ### RoboLab XBee Inventory (that we could find)  
 * https://www.sparkfun.com/products/retired/11634 - x2  
 * https://www.sparkfun.com/products/11812 - x1  
+* https://www.digikey.com/product-detail/en/sparkfun-electronics/WRL-11373/1568-1075-ND/5230944&?gclid=Cj0KCQjwh6XmBRDRARIsAKNInDHfV1iqHiZbvJLsWrnd96RWcduT1ICo8L4t-X_c5ncR_JlnT3mnJFoaAoqYEALw_wcB - x1
